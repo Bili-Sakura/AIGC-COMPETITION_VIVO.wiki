@@ -1,1 +1,1 @@
-Welcome to the AIGC-COMPETITION_VIVO wiki!
+# Welcome to the AIGC-COMPETITION_VIVO wiki!
