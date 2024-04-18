@@ -5,6 +5,7 @@
 > 翻墙访问:<https://aigc.vivo.com.cn>
 
 [参赛声明](./docs/attachments/中国高校计算机大赛%20-%20AIGC创新赛-参赛声明%20pdf.pdf)
+
 ![参赛声明](./docs/attachments/参赛声明.png)
 
 ## 赛事基本信息介绍
