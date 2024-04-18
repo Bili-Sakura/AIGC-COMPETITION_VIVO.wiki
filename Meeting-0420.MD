@@ -5,7 +5,7 @@
 > 翻墙访问:<https://aigc.vivo.com.cn>
 
 [参赛声明](./docs/attachments/中国高校计算机大赛%20-%20AIGC创新赛-参赛声明%20pdf.pdf)
-![参赛声明](./docs/attachments/参赛声明.png)
+![参赛声明](./docs/attachments/Annoncement.png)
 
 ## 赛事基本信息介绍
 
@@ -95,7 +95,7 @@
 
 1）应用赛道赛程安排
 
-![应用赛道赛程安排](./docs/attachments/应用赛道赛程安排.png)
+![应用赛道赛程安排](./docs/attachments/Schedule.png)
 
 2）应用赛道提交作品规范
 | 赛段  | 参赛形式 | 提交作品要求 |
@@ -202,7 +202,7 @@ A3、大赛不限定开发平台，允许使用第三方工具，但必须在文
 746637504（④群）
 
 （3）添加竞赛小助手微信
-![竞赛小助手微信](./docs/attachments/竞赛小助手微信.png)
+![竞赛小助手微信](./docs/attachments/QRCode.png)
 
 ## 应用赛道作品构想
 
