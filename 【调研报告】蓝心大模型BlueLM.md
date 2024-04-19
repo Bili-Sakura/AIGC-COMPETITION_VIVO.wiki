@@ -14,9 +14,21 @@ marp: true
 
 ---
 
-## Pretrain
+## Pretrain:BlueLM
 
 ![Table1](./attachments/BLUELM/Table1.png)
+
+---
+
+### Pretrain:Statistics_of_LLMs_over_10B
+
+![[Outside]Statistics_of_LLMs_over_10B](./attachments/BLUELM/[Outside]Statistics_of_LLMs_over_10B_Part1.png)
+
+---
+
+### Pretrain:Statistics_of_LLMs_over_10B
+
+![[Outside]Statistics_of_LLMs_over_10B](./attachments/BLUELM/[Outside]Statistics_of_LLMs_over_10B_Part2.png)
 
 ---
 
