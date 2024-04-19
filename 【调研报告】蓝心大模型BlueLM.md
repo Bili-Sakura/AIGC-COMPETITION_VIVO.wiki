@@ -84,9 +84,13 @@ We mainly compare BlueLM-7B with three other pretrained language models: LLaMA2-
 ### Baselines
 
 • LLaMA2-7B [14] is an open source language model trained on 2 trillion tokens. The context length is 4096. 
+
 • ChatGLM2-6B (base) [16] is an open source chat language model trained on 1.4 trillion bilingual tokens. 
+
 • Baichuan2-7B [19] is an open source language model trained on 2.6 trillion tokens with a focus on both English and Chinese, which achieves strong performance on several benchmarks. 
+
 • ChatGPT [9] is a chat language model developed by OpenAI, derived from a GPT-3 [8] variant and InstructGPT [59] approach. Owing to its superior performance, it has gained significant attention and emerged as a widely-used baseline for language models. 
+
 • GPT-4 [10] represents a state-of-the-art multi-modal language model developed by OpenAI, displaying a superior capabilities of complex reasoning over ChatGPT [9].
 
 ---
